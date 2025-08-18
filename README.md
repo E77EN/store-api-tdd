@@ -26,8 +26,6 @@ TDD, ou Desenvolvimento Orientado a Testes, é uma metodologia que foca na cria�
 
 O TDD segue um ciclo simples e iterativo, conhecido como **Red-Green-Refactor**:
 
-![Diagrama do Ciclo TDD](https://i.imgur.com/eB44a1s.png )
-
 1.  **🔴 Red (Vermelho):** Escrevo um teste para uma funcionalidade que ainda não existe. Como a funcionalidade não foi implementada, o teste irá falhar. Isso confirma que o teste está funcionando e que a nova funcionalidade é realmente necessária.
 2.  **🟢 Green (Verde):** Escrevo o código mínimo necessário para que o teste anterior passe. O objetivo aqui não é criar um código perfeito, mas sim fazer o teste passar o mais rápido possível.
 3.  **🔵 Refactor (Refatorar):** Com o teste passando, eu posso refatorar o código, ou seja, melhorá-lo sem alterar seu comportamento. Isso inclui otimizar a estrutura, remover duplicações e melhorar a legibilidade. Como tenho testes automatizados, posso fazer essas alterações com confiança.
